@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一千，怎么变成了 1？ · JSXGraph 刻度对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#152b34;background:#f7f7f2;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:860px;margin:auto;padding:clamp(22px,6vh,70px) 28px 22px}
+header,footer,.caption{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{letter-spacing:.05em;font-size:14px;font-weight:650}
+header b{color:#0c6e64;letter-spacing:0}
+header small,.hint,footer{color:#526368}
+h1{font-size:clamp(24px,4.5vw,40px);line-height:1.3;margin:.9em 0 .5em;letter-spacing:-.03em}
+p{margin:0}
+.hint{font-size:15px}
+nav{display:flex;gap:6px;border-bottom:1px solid #ccd5d1;margin:20px 0}
+button{appearance:none;font:inherit;border:0;background:none;color:#4c6066;font-weight:550;padding:10px 14px;cursor:pointer;border-bottom:3px solid transparent}
+button:hover{background:#e9efeb}
+button[aria-pressed=true]{color:#045e55;border-bottom-color:#08786c}
+button:focus-visible,a:focus-visible{outline:3px solid #2767bd;outline-offset:3px}
+article{background:white;border:1px solid #d7dcd7;border-radius:14px;box-shadow:0 6px 21px #112b3207;padding:22px 26px}
+.caption{font-size:14px;padding-bottom:15px;border-bottom:1px solid #e5e9e5;flex-wrap:wrap}
+code,.tick{font-family:"Cascadia Mono",Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums}
+.caption code{font-size:13px;letter-spacing:.03em;color:#38565a}
+.axis{color:#a43d19;margin-top:20px}
+.axis.fixed{color:#07665c}
+.axis b{font-weight:620;font-size:14px}
+.scale{height:65px;position:relative;margin:0 3px}
+.rail{height:2px;background:currentColor;position:absolute;left:0;right:4px;top:20px}
+.rail:after{content:"";position:absolute;width:8px;height:8px;border-style:solid;border-width:2px 2px 0 0;right:0;top:-4px;transform:rotate(45deg)}
+.tick{position:absolute;top:12px;transform:translateX(-50%);font-size:clamp(14px,2.7vw,21px);font-weight:600;white-space:pre}
+.tick:before{content:"";display:block;background:currentColor;margin:0 auto 4px;width:2px;height:17px}
+.tick:first-of-type{font-weight:400}
+.note{margin-top:16px;border-top:1px solid #e5e9e5;padding-top:17px;font-size:16px}
+footer{padding-top:18px;font-size:13px;align-items:flex-start}
+footer a{white-space:nowrap;color:#086459;font-weight:600}
+@media(max-width:575px){
+main{padding:22px 15px}
+header{font-size:12px}
+article{padding:16px 12px}
+nav{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;margin:12px 0}
+button{padding:8px 0;font-size:15px}
+.caption{gap:4px;display:grid;padding-bottom:12px}
+.axis{margin-top:14px}
+.tick{font-size:clamp(10px,3.4vw,15px)}
+.scale{height:56px}
+.note{font-size:15px;margin-top:12px;padding-top:13px}
+footer{flex-wrap:wrap;gap:7px}
+}
+</style>
+<main>
+    <header><span><b>JSXGraph</b>　坐标轴实验</span><small>修复前后对照</small></header>
+    <h1 id="headline">一千，怎么变成了 1？</h1>
+    <p class="hint">选择一个例子。两条轴使用相同的输入数字，只有刻度文字的处理方式不同。</p>
+    <nav id="tabs" aria-label="选择刻度示例"></nav>
+    <article aria-live="polite" aria-atomic="true">
+        <div class="caption"><span id="source"></span><code id="locale"></code></div>
+        <div class="axis"><b>修复前</b><div class="scale" id="old"></div></div>
+        <div class="axis fixed"><b>修复后</b><div class="scale" id="fixed"></div></div>
+        <p id="note" class="note"></p>
+    </article>
+    <footer><span>刻度文字取自 JSXGraph 的两个实际构建版本。示意图可离线使用。</span>
+        <a href="https://github.com/jsxgraph/jsxgraph/pull/984" target="_blank" rel="noopener">查看补丁 #984 ↗</a></footer>
+</main>
+<script>
+const rows = [{"name":"千位分组","title":"一千，怎么变成了 1？","locale":"de-DE","options":{},"points":[1000,2000,3000],"old":["1","2","3"],"note":"德语用点分隔千位。1.000 表示一千。原程序把这个点当作小数点，连同后面三个零一起删掉了。","fixed":["1.000","2.000","3.000"]},{"name":"科学计数法","title":"指数末尾的零也有意义","locale":"en-US","options":{"notation":"scientific"},"points":[12000000000,24000000000,36000000000],"old":["1.2E1","2.4E1","3.6E1"],"note":"第一个刻度是一百二十亿。1.2E10 表示 1.2 乘以 10 的十次方。指数末尾少了一个零，读数就成了 12。","fixed":["1.2E10","2.4E10","3.6E10"]},{"name":"长度单位","title":"米的英文里也有字母 e","locale":"en-US","options":{"style":"unit","unit":"meter","unitDisplay":"long"},"points":[2,4,6],"old":["2•10ters","4•10ters","6•10ters"],"note":"开启科学计数法美化时，原程序把 meters 里的 e 当成了指数符号。修复后可以直接读出 2 米、4 米和 6 米。","fixed":["2 meters","4 meters","6 meters"]},{"name":"小数位数","title":"保留老师指定的两位小数","locale":"en-US","options":{"minimumFractionDigits":2},"points":[1.2,2.4,3.6],"old":["1.2","2.4","3.6"],"note":"1.2 和 1.20 的数值相同。要求保留两位小数时，第二位即使是零，也应该出现在刻度上。","fixed":["1.20","2.40","3.60"]}];
+const el = id => document.getElementById(id);
+function axis(id, labels){
+    const rail = document.createElement("div");
+    rail.className = "rail";
+    el(id).replaceChildren(rail);
+    labels.forEach((label,i)=>{
+        const tick = document.createElement("span");
+        tick.className = "tick";
+        tick.style.left = (17+i*32)+"%";
+        tick.textContent = label;
+        el(id).append(tick);
+    });
+}
+function show(i){
+    const row = rows[i];
+    el("headline").textContent=row.title;
+    el("source").textContent="输入数字　"+row.points.join("、");
+    el("locale").textContent=row.locale==="de-DE"?"德语 · de-DE":"英语 · en-US";
+    Array.from(el("tabs").children).forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));
+    axis("old",row.old);
+    axis("fixed",row.fixed);
+    el("note").textContent=row.note;
+}
+rows.forEach((row,i)=>{
+    const b=document.createElement("button");
+    b.type="button";
+    b.textContent=row.name;
+    b.addEventListener("click",()=>show(i));
+    el("tabs").append(b);
+});
+show(0);
+</script>
+</html>
