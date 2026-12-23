@@ -11,11 +11,13 @@
 
 **[SpliceBack](https://github.com/spikeyang1030-maker/spliceback)**　在浏览器里对比成片和原素材，找回每个镜头的来源和起始帧，导出可继续修剪的时间线。视频留在本机。
 
-[打开演示](https://spikeyang1030-maker.github.io/spliceback/) → 选中第 02 个镜头 → 点击「查看入点前画面」。左边的成片停在湖边，右边能看到被剪掉的两秒。
+[打开演示](https://spikeyang1030-maker.github.io/spliceback/) → 选中第 05 个镜头 → 点击「查看入点前画面」。左侧成片停在灯塔前，右侧能回看原片里被剪掉的两秒。
 
-[![SpliceBack 复原的五个镜头，右侧可回看入点前的素材](https://raw.githubusercontent.com/spikeyang1030-maker/spliceback/v0.1.0/docs/before-cut.png)](https://spikeyang1030-maker.github.io/spliceback/)
+[![SpliceBack 复原的五个镜头，右侧可回看入点前的素材](https://raw.githubusercontent.com/spikeyang1030-maker/spliceback/v0.2.0/docs/before-cut.png)](https://spikeyang1030-maker.github.io/spliceback/)
 
-[中文使用说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [原理和算法](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/matching.md) · [实拍测试及失败案例](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/field.md)
+用 Shotcut 的渲染引擎测试时，移走成片文件，把最后一段向前拉长两秒。重建视频的 288 帧全部对应到预期素材位置，包括成片里从未出现的 48 帧。[复现实验](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/export.md#render-the-mlt-project)
+
+[中文使用说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [下载示例工程](https://github.com/spikeyang1030-maker/spliceback/releases/latest/download/SpliceBack-example.zip) · [实拍测试及局限](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/validation.md)
 
 ### 已经在原点，为什么还要绕一圈？
 
