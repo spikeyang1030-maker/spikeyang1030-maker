@@ -19,6 +19,8 @@
 
 [也可以看一段改剪前后的对比](https://spikeyang1030-maker.github.io/spliceback/recut/)。在电脑上[打开工具](https://spikeyang1030-maker.github.io/spliceback/)，选 05 号镜头，点击「查看入点前画面」，就能看到被剪掉的两秒。
 
+**播客剪好了，视频还得再剪一遍吗？** 在[声音反剪实验版](https://spikeyang1030-maker.github.io/spliceback/audio/)里播放 6.75 秒的 MP3，点第 02 段，看它如何从十秒原片中找回湖边的画面。示例用的是音乐。另有[三段中英文朗读的实测和误差](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/voice-tests.md)。
+
 [中文使用说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [下载示例工程](https://github.com/spikeyang1030-maker/spliceback/releases/latest/download/SpliceBack-example.zip) · [实拍画面来源与署名](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/long-edit.md#inspect-the-restored-frames)
 
 ### 已经在原点，为什么还要绕一圈？
