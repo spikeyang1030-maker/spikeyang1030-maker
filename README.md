@@ -15,10 +15,18 @@
 
 **[002　回路连通性](https://github.com/spikeyang1030-maker/Loop-Connectivity)**　连续选取的五个等价条件，已通过 Lean 4 本地检查。 [查看定理](https://github.com/spikeyang1030-maker/Loop-Connectivity/blob/main/Loops/Theorem.lean#L79-L95)
 
-### 开源协作
+### 可以动手试的项目
 
-**[wheelpair](https://github.com/spikeyang1030-maker/wheelpair)**　新版 Python 安装包里文件更多，怎么还会漏掉一个模块？这个命令行工具会逐项比较新旧版本的文件和命令入口。[复现两个真实案例](https://github.com/spikeyang1030-maker/wheelpair/blob/main/README.zh-CN.md)
+**[两步能走到哪里？](https://github.com/spikeyang1030-maker/two-step-reachability)**　拖动目标点，试着用两次有限推力到达它。把两支箭头的长度都固定成 1，原来够得到的点可能就够不到了。[下载离线图解](https://github.com/spikeyang1030-maker/two-step-reachability/releases/download/v1.0.0/two-step-reachability.html)
 
-**[python-markdown2 · PR #813](https://github.com/trentm/python-markdown2/pull/813)**　修正只有表头的 Markdown 表格跨过空行、吞掉下一张表格或含竖线段落的问题。[查看补丁与回归测试](https://github.com/trentm/python-markdown2/pull/813/files)
+**[wheelpair](https://github.com/spikeyang1030-maker/wheelpair)**　新版安装包里文件更多，为什么还会漏掉一个模块？这个命令行工具逐项比较 Python 安装包的文件和命令入口，首次发布也能检查。[复现三个真实案例](https://github.com/spikeyang1030-maker/wheelpair/blob/main/README.zh-CN.md)
 
-这两项工作的代码与测试由 OpenAI Codex 完成。
+### 提交给上游的补丁
+
+| 项目 | 解决的问题 |
+| --- | --- |
+| [python-markdown2 #813](https://github.com/trentm/python-markdown2/pull/813) | 只有表头的表格会跨过空行，吞掉下一张表格或带竖线的正文。 |
+| [Lean doc-gen4 #459](https://github.com/leanprover/doc-gen4/pull/459) | 文档漏掉了 `protected`，读者难以看出哪些定理仍需带命名空间使用。 |
+| [Pygments #3667](https://github.com/pygments/pygments/pull/3667) | C 和 C++ 函数参数中的行注释含右括号时，注释里的词可能被当成代码高亮。 |
+
+以上两个项目和三份补丁的实现与测试由 OpenAI Codex 在账号所有者授权下完成。评审和合并状态见各项目的 PR 页面。
