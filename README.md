@@ -11,9 +11,9 @@
 
 [**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 从成片出发，在原素材里寻找每个镜头的起始帧。找到后，可以把剪掉的画面加回来。整个过程在本机浏览器里完成。
 
-[**开声对比两版 →**](https://spikeyang1030-maker.github.io/spliceback/recut/)　同一辆车经过同一座桥。第二遍早两秒开始，多了两声喇叭。画面和声音都来自同一份原片，示例音效由程序合成。
+[**18 秒演示**](https://spikeyang1030-maker.github.io/spliceback/clips/#zh) · [**开声对比两版 →**](https://spikeyang1030-maker.github.io/spliceback/recut/)　同一辆车经过同一座桥。第二遍早两秒开始，多了两声喇叭。画面和声音都来自同一份原片，示例音效由程序合成。
 
-[**亲手改剪 →**](https://spikeyang1030-maker.github.io/spliceback/cut/sound/)　点扬声器，再点「加回两秒」。导出 Shotcut 工程时勾选「使用原片同期声」，声音会跟着画面走。也可以[用雁群过马路的实拍画面试一次](https://spikeyang1030-maker.github.io/spliceback/cut/camera/)，从 360p 预览和高清原片剪出 720p 静音成片。
+[**亲手改剪 →**](https://spikeyang1030-maker.github.io/spliceback/cut/sound/)　点扬声器，再点「加回两秒」。浏览器支持 AAC 编码时，点「生成原声 MP4」就能保存 12 秒的成片。还可以导出带同期声的 Shotcut 工程。也可以[用雁群过马路的实拍画面试一次](https://spikeyang1030-maker.github.io/spliceback/cut/camera/)，从 360p 预览和高清原片剪出 720p 静音成片。
 
 <a href="https://spikeyang1030-maker.github.io/spliceback/cut/sound/">
   <picture>
