@@ -9,17 +9,17 @@
 
 ### 剪辑工程丢了，能从成片剪回去吗？
 
-**[SpliceBack](https://github.com/spikeyang1030-maker/spliceback)**　在浏览器里对比成片和原素材，找回每个镜头的来源和起始帧，导出可继续修剪的时间线。视频留在本机。
+**[SpliceBack](https://github.com/spikeyang1030-maker/spliceback)**　手里只剩低清成片和一堆原视频，怎么重新交一版高清的？这个工具在本地浏览器里查找镜头来源和起始帧，重建一条可以继续修剪的时间线。
 
-[**看两版剪辑对比 →**](https://spikeyang1030-maker.github.io/spliceback/recut/)　先点「看原剪辑」，再点「加回两秒」。注意灯塔出现时，露营车开到了哪里。
+[**拖动分界线看上海夜景 →**](https://spikeyang1030-maker.github.io/spliceback/restore/)　左边是 360p 成片，右边是找回原素材后用 Shotcut 的渲染引擎重新输出的同一帧。手机也能试。
 
-想自己试试，可以在电脑上[打开工具](https://spikeyang1030-maker.github.io/spliceback/)，选中第 05 个镜头，点击「查看入点前画面」。
+[![拖动对比上海夜景的低清成片和原素材重渲染画面](./restore.png)](https://spikeyang1030-maker.github.io/spliceback/restore/)
 
-[![SpliceBack 复原的五个镜头，右侧可回看入点前的素材](https://raw.githubusercontent.com/spikeyang1030-maker/spliceback/v0.2.0/docs/before-cut.png)](https://spikeyang1030-maker.github.io/spliceback/)
+固定算法后，用同一组 9 段实拍素材重新剪了一条 3 分钟的片子。72 个镜头里，720p 版有 63 个完整找回原文件、起始帧和两端剪点，360p 版有 42 个。重复运动和低清画面仍需人工检查。[逐帧测试与局限](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/long-edit.md)
 
-用 Shotcut 的渲染引擎测试时，移走成片文件，把最后一段向前拉长两秒。重建视频的 288 帧全部对应到预期素材位置，包括成片里从未出现的 48 帧。[复现实验](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/export.md#render-the-mlt-project)
+[也可以看一段改剪前后的对比](https://spikeyang1030-maker.github.io/spliceback/recut/)。在电脑上[打开工具](https://spikeyang1030-maker.github.io/spliceback/)，选 05 号镜头，点击「查看入点前画面」，就能看到被剪掉的两秒。
 
-[中文使用说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [下载示例工程](https://github.com/spikeyang1030-maker/spliceback/releases/latest/download/SpliceBack-example.zip) · [实拍测试及局限](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/validation.md)
+[中文使用说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [下载示例工程](https://github.com/spikeyang1030-maker/spliceback/releases/latest/download/SpliceBack-example.zip) · [实拍画面来源与署名](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/long-edit.md#inspect-the-restored-frames)
 
 ### 已经在原点，为什么还要绕一圈？
 
