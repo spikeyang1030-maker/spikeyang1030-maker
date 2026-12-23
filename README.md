@@ -7,21 +7,17 @@
 
 我在 [**MathDiscovery**](https://github.com/spikeyang1030-maker/MathDiscovery) 记录用 AI 探索数学难题的过程。我负责选题和研究指导，ChatGPT 和 Codex 完成主要推导、写作与形式化。
 
-### 剪辑工程丢了，能从成片剪回去吗？
+### 剪辑工程丢了，能把剪掉的两秒加回来吗？
 
-**[SpliceBack](https://github.com/spikeyang1030-maker/spliceback)**　手里只剩低清成片和一堆原视频，怎么重新交一版高清的？这个工具在本地浏览器里查找镜头来源和起始帧，重建一条可以继续修剪的时间线。
+[**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 用一份成片和原素材重建时间线。它能找到每个镜头从哪个文件的哪一帧开始，让你重新选择起点和终点。全程在本机浏览器里处理。
 
-[**拖动分界线看上海夜景 →**](https://spikeyang1030-maker.github.io/spliceback/restore/)　左边是 360p 成片，右边是找回原素材后用 Shotcut 的渲染引擎重新输出的同一帧。手机也能试。
+[**动手试试 →**](https://spikeyang1030-maker.github.io/spliceback/cut/)　点「加回两秒」，看小车驶上桥。再点「生成静音 MP4」，把十秒短片剪成十二秒。也可以[用雁群过马路的实拍画面试一次](https://spikeyang1030-maker.github.io/spliceback/cut/camera/)，从 360p 预览和原片剪出 720p 成片。
 
-[![拖动对比上海夜景的低清成片和原素材重渲染画面](./restore.png)](https://spikeyang1030-maker.github.io/spliceback/restore/)
+[![从原片找回小车驶上桥的画面，灯塔镜头起点提前 48 帧](./spliceback-cut.png)](https://spikeyang1030-maker.github.io/spliceback/cut/)
 
-固定算法后，用同一组 9 段实拍素材重新剪了一条 3 分钟的片子。72 个镜头里，720p 版有 63 个完整找回原文件、起始帧和两端剪点，360p 版有 42 个。重复运动和低清画面仍需人工检查。[逐帧测试与局限](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/long-edit.md)
+三分钟实拍测试里，72 个镜头中，720p 版有 63 个完整找回原文件、起始帧和两端剪点，360p 版有 42 个。重复动作仍需人工检查。[实测和局限](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/long-edit.md) · [演示复现与素材署名](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/cut.md)
 
-[也可以看一段改剪前后的对比](https://spikeyang1030-maker.github.io/spliceback/recut/)。在电脑上[打开工具](https://spikeyang1030-maker.github.io/spliceback/)，选 05 号镜头，点击「查看入点前画面」，就能看到被剪掉的两秒。
-
-**播客剪好了，视频还得再剪一遍吗？** 在[声音反剪实验版](https://spikeyang1030-maker.github.io/spliceback/audio/)里播放 6.75 秒的 MP3，点第 02 段，看它如何从十秒原片中找回湖边的画面。示例用的是音乐。另有[三段中英文朗读的实测和误差](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/voice-tests.md)。
-
-[中文使用说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [下载示例工程](https://github.com/spikeyang1030-maker/spliceback/releases/latest/download/SpliceBack-example.zip) · [实拍画面来源与署名](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/long-edit.md#inspect-the-restored-frames)
+[中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [手机对比上海夜景](https://spikeyang1030-maker.github.io/spliceback/restore/) · [按成品音频剪视频](https://spikeyang1030-maker.github.io/spliceback/audio/)
 
 ### 已经在原点，为什么还要绕一圈？
 
