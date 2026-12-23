@@ -11,7 +11,9 @@
 
 **[SpliceBack](https://github.com/spikeyang1030-maker/spliceback)**　在浏览器里对比成片和原素材，找回每个镜头的来源和起始帧，导出可继续修剪的时间线。视频留在本机。
 
-[打开演示](https://spikeyang1030-maker.github.io/spliceback/) → 选中第 05 个镜头 → 点击「查看入点前画面」。左侧成片停在灯塔前，右侧能回看原片里被剪掉的两秒。
+[**看两版剪辑对比 →**](https://spikeyang1030-maker.github.io/spliceback/recut/)　先点「看原剪辑」，再点「加回两秒」。注意灯塔出现时，露营车开到了哪里。
+
+想自己试试，可以在电脑上[打开工具](https://spikeyang1030-maker.github.io/spliceback/)，选中第 05 个镜头，点击「查看入点前画面」。
 
 [![SpliceBack 复原的五个镜头，右侧可回看入点前的素材](https://raw.githubusercontent.com/spikeyang1030-maker/spliceback/v0.2.0/docs/before-cut.png)](https://spikeyang1030-maker.github.io/spliceback/)
 
