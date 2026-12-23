@@ -7,6 +7,16 @@
 
 我在 [**MathDiscovery**](https://github.com/spikeyang1030-maker/MathDiscovery) 记录用 AI 探索数学难题的过程。我负责选题和研究指导，ChatGPT 和 Codex 完成主要推导、写作与形式化。
 
+### 剪辑工程丢了，能从成片剪回去吗？
+
+**[SpliceBack](https://github.com/spikeyang1030-maker/spliceback)**　在浏览器里对比成片和原素材，找回每个镜头的来源和起始帧，导出可继续修剪的时间线。视频留在本机。
+
+[打开演示](https://spikeyang1030-maker.github.io/spliceback/) → 选中第 02 个镜头 → 点击「查看入点前画面」。左边的成片停在湖边，右边能看到被剪掉的两秒。
+
+[![SpliceBack 复原的五个镜头，右侧可回看入点前的素材](https://raw.githubusercontent.com/spikeyang1030-maker/spliceback/v0.1.0/docs/before-cut.png)](https://spikeyang1030-maker.github.io/spliceback/)
+
+[中文使用说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [原理和算法](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/matching.md) · [实拍测试及失败案例](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/field.md)
+
 ### 已经在原点，为什么还要绕一圈？
 
 假设从附近任何一点出发，都能在一分钟内回到原点。能否让控制方案随起点连续变化，并且从原点出发时始终使用零控制？ [**读图解 →**](https://github.com/spikeyang1030-maker/MathDiscovery/tree/main/stories/01-control)
@@ -31,4 +41,4 @@
 | [Lean doc-gen4 #460](https://github.com/leanprover/doc-gen4/pull/460) | 先后生成几个库的文档后，查询第一个库可能拿到最后一个库的页面清单。 |
 | [Pygments #3667](https://github.com/pygments/pygments/pull/3667) | C 和 C++ 函数参数中的行注释含右括号时，注释里的词可能被当成代码高亮。 |
 
-以上两个项目和这些补丁的实现与测试由 OpenAI Codex 在账号所有者授权下完成。评审和合并状态见各项目的 PR 页面。
+SpliceBack、两步能走到哪里、wheelpair 和这些补丁的主要实现与测试由 OpenAI Codex 在账号所有者授权下完成。评审和合并状态见各项目的 PR 页面。
