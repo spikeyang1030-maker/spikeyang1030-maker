@@ -9,11 +9,16 @@
 
 ### 剪辑工程丢了，能把剪掉的两秒加回来吗？
 
-[**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 用一份成片和原素材重建时间线。它能找到每个镜头从哪个文件的哪一帧开始，让你重新选择起点和终点。全程在本机浏览器里处理。
+[**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 从成片出发，在原素材里寻找每个镜头的起始帧。找到后，可以把剪掉的画面加回来。整个过程在本机浏览器里完成。
 
-[**动手试试 →**](https://spikeyang1030-maker.github.io/spliceback/cut/)　点「加回两秒」，看小车驶上桥。再点「生成静音 MP4」，把十秒短片剪成十二秒。也可以[用雁群过马路的实拍画面试一次](https://spikeyang1030-maker.github.io/spliceback/cut/camera/)，从 360p 预览和原片剪出 720p 成片。
+[**动手试试 →**](https://spikeyang1030-maker.github.io/spliceback/cut/)　点「加回两秒」，看小车驶上桥。点「复核时间线」确认画面来自哪段原片，再点「改剪」回来生成十二秒的静音 MP4。也可以[用雁群过马路的实拍画面试一次](https://spikeyang1030-maker.github.io/spliceback/cut/camera/)，从 360p 预览和原片剪出 720p 成片。
 
-[![从原片找回小车驶上桥的画面，灯塔镜头起点提前 48 帧](./spliceback-cut.png)](https://spikeyang1030-maker.github.io/spliceback/cut/)
+<a href="https://spikeyang1030-maker.github.io/spliceback/cut/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./spliceback-cut.png">
+    <img alt="在原片中找到小车驶上桥的镜头，把起点提前 48 帧，再导出十二秒的短片" src="./spliceback-tour.gif" width="960">
+  </picture>
+</a>
 
 三分钟实拍测试里，72 个镜头中，720p 版有 63 个完整找回原文件、起始帧和两端剪点，360p 版有 42 个。重复动作仍需人工检查。[实测和局限](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/long-edit.md) · [演示复现与素材署名](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/cut.md)
 
