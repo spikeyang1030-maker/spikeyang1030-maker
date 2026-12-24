@@ -7,24 +7,17 @@
 
 我在 [**MathDiscovery**](https://github.com/spikeyang1030-maker/MathDiscovery) 记录用 AI 探索数学难题的过程。我负责选题和研究指导，ChatGPT 和 Codex 完成主要推导、写作与形式化。
 
-### 剪辑工程丢了，能把剪掉的两秒加回来吗？
+### 竖屏成片里的另一只大雁去哪了？
 
-[**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 从成片出发，在原素材里寻找每个镜头的起始帧。找到后，可以把剪掉的画面加回来。整个过程在本机浏览器里完成。
+[**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 从成片和原素材找回可编辑的时间线。即使竖屏短片的每个镜头都裁在不同位置，也可以试着从横屏原片中找回两侧的画面。视频留在本机。
 
-[**18 秒演示**](https://spikeyang1030-maker.github.io/spliceback/clips/#zh) · [**开声对比两版 →**](https://spikeyang1030-maker.github.io/spliceback/recut/)　同一辆车经过同一座桥。第二遍早两秒开始，多了两声喇叭。画面和声音都来自同一份原片，示例音效由程序合成。
+[**在浏览器里试试 →**](https://spikeyang1030-maker.github.io/spliceback/wide/#zh)　点第 **02** 段，绿色框是竖屏里能看到的部分。再点「制作横屏 MP4」，用三份原录像重新剪出十秒横屏短片。
 
-[**亲手改剪 →**](https://spikeyang1030-maker.github.io/spliceback/cut/sound/)　点扬声器，再点「加回两秒」。浏览器支持 AAC 编码时，点「生成原声 MP4」就能保存 12 秒的成片。还可以导出带同期声的 Shotcut 工程。也可以[用雁群过马路的实拍画面试一次](https://spikeyang1030-maker.github.io/spliceback/cut/camera/)，从 360p 预览和高清原片剪出 720p 静音成片。
+[![竖屏成片和完整的横屏原片，取景框外还有一只大雁](./spliceback-wide.jpg)](https://spikeyang1030-maker.github.io/spliceback/wide/#zh)
 
-<a href="https://spikeyang1030-maker.github.io/spliceback/cut/sound/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./spliceback-cut.png">
-    <img alt="在原片中找到小车驶上桥的镜头，把起点提前 48 帧，再导出十二秒的短片" src="./spliceback-tour.gif" width="960">
-  </picture>
-</a>
+这项预览需要原素材和逐段固定的取景位置。在两条各三分钟、使用同一批实拍素材的测试片里，8,640 帧中有 7,047 帧自动找对了原文件和对应帧，另有 1,593 帧留给人确认。[实验方法与局限](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md)
 
-三分钟实拍测试里，72 个镜头中，720p 版有 63 个完整找回原文件、起始帧和两端剪点，360p 版有 42 个。重复动作仍需人工检查。[实测和局限](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/long-edit.md) · [演示复现与素材署名](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/cut.md)
-
-[中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [手机对比上海夜景](https://spikeyang1030-maker.github.io/spliceback/restore/) · [按成品音频剪视频](https://spikeyang1030-maker.github.io/spliceback/audio/)
+[中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [18 秒看改剪](https://spikeyang1030-maker.github.io/spliceback/clips/#zh) · [找回被剪掉的声音](https://spikeyang1030-maker.github.io/spliceback/cut/sound/) · [按成品音频剪视频](https://spikeyang1030-maker.github.io/spliceback/audio/)
 
 ### 已经在原点，为什么还要绕一圈？
 
