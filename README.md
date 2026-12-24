@@ -7,21 +7,17 @@
 
 我在 [**MathDiscovery**](https://github.com/spikeyang1030-maker/MathDiscovery) 记录用 AI 探索数学难题的过程。我负责选题和研究指导，ChatGPT 和 Codex 完成主要推导、写作与形式化。
 
-### 竖屏成片里的另一只大雁去哪了？
+### 换另一只雁当主角
 
-[**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 从成片和原素材找回可编辑的时间线。手里有横屏原片，就可以找回竖屏画面两侧的内容。视频留在本机。
+[**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 从成片和原素材找回丢失的剪辑时间线。给它竖屏成片和横屏原片，它能找到每段镜头出自哪个文件、从哪一帧开始，以及取景框怎样移动。视频留在本机。主要开发由 Codex 完成。
 
-[**拖动看看框外 →**](https://spikeyang1030-maker.github.io/spliceback/reveal/#zh)　把绿色滑块拉到右边，就能看到另一只大雁。点下方的四个镜头，看看取景框怎样随剪点移动。这段十秒样片也可以在手机上看。
+[**看 4.5 秒对照**](https://spikeyang1030-maker.github.io/spliceback/wide/reframe-zh.mp4) · [**拖出框外的画面**](https://spikeyang1030-maker.github.io/spliceback/compare/#zh) · [English demo](https://spikeyang1030-maker.github.io/spliceback/compare/#en)
 
-[![竖屏成片和完整的横屏原片，取景框外还有一只大雁](./spliceback-wide.jpg)](https://spikeyang1030-maker.github.io/spliceback/reveal/#zh)
+[![左边是找回的取景，右边是给另一只雁重做的竖屏镜头。](https://raw.githubusercontent.com/spikeyang1030-maker/spliceback/4b3b8cfe2ad7ae694b9aee335c6399e0f36d11fc/docs/reframe-zh.png)](https://spikeyang1030-maker.github.io/spliceback/wide/?reframe=1#zh)
 
-[**用自己的视频 →**](https://spikeyang1030-maker.github.io/spliceback/local/#zh)　在桌面版 Chrome 或 Edge 里选一条成片和对应的原片，点「检查素材」，再重建时间线。也可以[下载离线版](https://spikeyang1030-maker.github.io/spliceback/local/SpliceBack-Local.zip)，解压后断网使用。
+[**在浏览器里换主角 →**](https://spikeyang1030-maker.github.io/spliceback/wide/?reframe=1#zh)　用桌面版 Chrome 或 Edge 打开，点「试试右边的雁」，拖动进度条。也可以自己点选主体，导出静音竖屏 MP4 或可编辑的 Shotcut 工程。
 
-[**只改一个关键帧，小雁就入镜了 →**](https://spikeyang1030-maker.github.io/spliceback/keyframes/#zh)　点第 77 帧，看右下角。画面向左移了 60 像素，原本在画外的小雁就出现了。两份工程各渲染了 240 帧，其中 20 帧发生变化。[下载 Shotcut 工程和原片](https://spikeyang1030-maker.github.io/spliceback/wide/SpliceBack-portrait.zip)
-
-[**在桌面浏览器里重建 →**](https://spikeyang1030-maker.github.io/spliceback/wide/?track=1#zh)　选第二段，拖动滑块，核对取景框横移的 240 像素。也可以试试[只补回缺失的 63 帧](https://spikeyang1030-maker.github.io/spliceback/wide/?find=geese#zh)。[实测和限制](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md#follow-a-moving-crop)
-
-[中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [18 秒看改剪](https://spikeyang1030-maker.github.io/spliceback/clips/#zh) · [找回被剪掉的声音](https://spikeyang1030-maker.github.io/spliceback/cut/sound/) · [按成品音频剪视频](https://spikeyang1030-maker.github.io/spliceback/audio/)
+[用自己的视频](https://spikeyang1030-maker.github.io/spliceback/local/?portrait=1#zh) · [离线版](https://spikeyang1030-maker.github.io/spliceback/local/SpliceBack-Local.zip) · [跟踪移动取景](https://spikeyang1030-maker.github.io/spliceback/wide/?track=1#zh) · [原理与逐帧验证](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md#check-the-exported-pixels) · [中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md)
 
 ### 已经在原点，为什么还要绕一圈？
 
