@@ -9,7 +9,7 @@
 
 ### 竖屏成片里的另一只大雁去哪了？
 
-[**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 从成片和原素材找回可编辑的时间线。即使竖屏短片的每个镜头都裁在不同位置，也可以试着从横屏原片中找回两侧的画面。视频留在本机。
+[**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 从成片和原素材找回可编辑的时间线。手里有横屏原片，就可以找回竖屏画面两侧的内容。视频留在本机。
 
 [**拖动看看框外 →**](https://spikeyang1030-maker.github.io/spliceback/reveal/#zh)　把绿色滑块拉到右边，就能看到另一只大雁。点下方的四个镜头，看看取景框怎样随剪点移动。这段十秒样片也可以在手机上看。
 
@@ -17,7 +17,7 @@
 
 [**在编辑器里补回 63 帧 →**](https://spikeyang1030-maker.github.io/spliceback/wide/?find=geese#zh)　用桌面版 Chrome 或 Edge 打开，勾选 `geese.mp4`，点「补入勾选片段」。另外三个镜头会原样保留。
 
-这项预览需要原素材，每段的取景位置要固定。一次提供全部九份原片时，两条三分钟测试片共 8,640 帧，自动找对了其中 7,047 帧的原文件和入点，另有 1,593 帧留待确认。[实验方法与局限](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md)
+[**取景框移动时怎么找回原片？**](https://spikeyang1030-maker.github.io/spliceback/wide/?track=1#zh)　点第二段，拖动滑块。竖屏窗口在雁群的原始录像上横移了 240 像素。核对首尾，再决定是否接回这一段。这个十秒示例的 4 个镜头共 240 帧，保存的工程逐帧对上了来源、时间和取景位置。[看实测和限制](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md#follow-a-moving-crop)
 
 [用自己的素材试试](https://spikeyang1030-maker.github.io/spliceback/wide/#zh) · [中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [18 秒看改剪](https://spikeyang1030-maker.github.io/spliceback/clips/#zh) · [找回被剪掉的声音](https://spikeyang1030-maker.github.io/spliceback/cut/sound/) · [按成品音频剪视频](https://spikeyang1030-maker.github.io/spliceback/audio/)
 
