@@ -15,11 +15,13 @@
 
 [![竖屏成片和完整的横屏原片，取景框外还有一只大雁](./spliceback-wide.jpg)](https://spikeyang1030-maker.github.io/spliceback/reveal/#zh)
 
+[**用自己的视频 →**](https://spikeyang1030-maker.github.io/spliceback/local/#zh)　在桌面版 Chrome 或 Edge 里选一条成片和对应的原片，点「检查素材」，再重建时间线。也可以[下载离线版](https://spikeyang1030-maker.github.io/spliceback/local/SpliceBack-Local.zip)，解压后断网使用。
+
 [**只改一个关键帧，小雁就入镜了 →**](https://spikeyang1030-maker.github.io/spliceback/keyframes/#zh)　点第 77 帧，看右下角。画面向左移了 60 像素，原本在画外的小雁就出现了。两份工程各渲染了 240 帧，其中 20 帧发生变化。[下载 Shotcut 工程和原片](https://spikeyang1030-maker.github.io/spliceback/wide/SpliceBack-portrait.zip)
 
 [**在桌面浏览器里重建 →**](https://spikeyang1030-maker.github.io/spliceback/wide/?track=1#zh)　选第二段，拖动滑块，核对取景框横移的 240 像素。也可以试试[只补回缺失的 63 帧](https://spikeyang1030-maker.github.io/spliceback/wide/?find=geese#zh)。[实测和限制](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md#follow-a-moving-crop)
 
-[用自己的素材试试](https://spikeyang1030-maker.github.io/spliceback/wide/#zh) · [中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [18 秒看改剪](https://spikeyang1030-maker.github.io/spliceback/clips/#zh) · [找回被剪掉的声音](https://spikeyang1030-maker.github.io/spliceback/cut/sound/) · [按成品音频剪视频](https://spikeyang1030-maker.github.io/spliceback/audio/)
+[中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [18 秒看改剪](https://spikeyang1030-maker.github.io/spliceback/clips/#zh) · [找回被剪掉的声音](https://spikeyang1030-maker.github.io/spliceback/cut/sound/) · [按成品音频剪视频](https://spikeyang1030-maker.github.io/spliceback/audio/)
 
 ### 已经在原点，为什么还要绕一圈？
 
