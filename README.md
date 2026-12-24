@@ -11,7 +11,11 @@
 
 [**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 在浏览器里找回可编辑的时间线。视频留在本机，支持离线使用。主要开发由 Codex 完成。
 
-[**把雁群移到开头 →**](https://spikeyang1030-maker.github.io/spliceback/split/?order=1#zh)　只有一条十秒成片。浏览器找到了四个镜头，已经选中第二个。点「移到开头」和「生成静音 MP4」，看雁群先出场。还可以下载工程，在 Shotcut 里接着剪。
+[**同一条十秒短片，你会选哪个镜头开场？**](https://spikeyang1030-maker.github.io/spliceback/start/#zh)　点一张图看对应的剪法。四个版本都能下载 MP4 和 Shotcut 工程。
+
+<p><a href="https://spikeyang1030-maker.github.io/spliceback/start/?first=1#zh"><img width="24%" src="https://raw.githubusercontent.com/spikeyang1030-maker/spliceback/fd7d8ae3c6800ab29344d3e447800e5967108599/start/open-1.jpg" alt="让上海夜景先出场"></a><a href="https://spikeyang1030-maker.github.io/spliceback/start/?first=2#zh"><img width="24%" src="https://raw.githubusercontent.com/spikeyang1030-maker/spliceback/fd7d8ae3c6800ab29344d3e447800e5967108599/start/open-2.jpg" alt="让雁群先出场"></a><a href="https://spikeyang1030-maker.github.io/spliceback/start/?first=3#zh"><img width="24%" src="https://raw.githubusercontent.com/spikeyang1030-maker/spliceback/fd7d8ae3c6800ab29344d3e447800e5967108599/start/open-3.jpg" alt="让车站先出场"></a><a href="https://spikeyang1030-maker.github.io/spliceback/start/?first=4#zh"><img width="24%" src="https://raw.githubusercontent.com/spikeyang1030-maker/spliceback/fd7d8ae3c6800ab29344d3e447800e5967108599/start/open-4.jpg" alt="让城市灯火先出场"></a></p>
+
+[**在电脑上亲手剪一次 →**](https://spikeyang1030-maker.github.io/spliceback/split/?order=1#zh)　用 Chrome 或 Edge 打开，雁群镜头已选中。点「移到开头」和「生成静音 MP4」，也可以拖出自己的顺序。
 
 [**如果横屏原片还在 →**](https://spikeyang1030-maker.github.io/spliceback/wide/?reframe=1#zh)　从竖屏成片反查每个镜头的原片、起止帧和取景框。点「试试右边的雁」，让镜头跟着另一只雁走。[看 4.5 秒对照](https://spikeyang1030-maker.github.io/spliceback/wide/reframe-zh.mp4)
 
@@ -19,7 +23,7 @@
 
 [**有 140 帧看起来像别处，真的剪错了吗？**](https://github.com/spikeyang1030-maker/spikeyang1030-maker/tree/main/notes/shot-order)　用近两分钟的成片做了一次实验。把 49 个镜头重新排列，在浏览器编码前核对全部 2,802 帧。附复现脚本。
 
-[用自己的视频](https://spikeyang1030-maker.github.io/spliceback/local/#zh) · [离线版](https://spikeyang1030-maker.github.io/spliceback/local/SpliceBack-Local.zip) · [4K 逐帧测量](https://spikeyang1030-maker.github.io/spliceback/wide/uhd/#zh) · [取景原理](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md#check-the-exported-pixels) · [中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [English demo](https://spikeyang1030-maker.github.io/spliceback/split/?order=1#en)
+[用自己的视频](https://spikeyang1030-maker.github.io/spliceback/local/#zh) · [离线版](https://spikeyang1030-maker.github.io/spliceback/local/SpliceBack-Local.zip) · [4K 逐帧测量](https://spikeyang1030-maker.github.io/spliceback/wide/uhd/#zh) · [取景原理](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md#check-the-exported-pixels) · [中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [English demo](https://spikeyang1030-maker.github.io/spliceback/start/#en)
 
 ### 已经在原点，为什么还要绕一圈？
 
