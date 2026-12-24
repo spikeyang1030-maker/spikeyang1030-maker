@@ -11,11 +11,13 @@
 
 [**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 从成片和原素材找回可编辑的时间线。即使竖屏短片的每个镜头都裁在不同位置，也可以试着从横屏原片中找回两侧的画面。视频留在本机。
 
-[**在浏览器里试试 →**](https://spikeyang1030-maker.github.io/spliceback/wide/#zh)　点第 **02** 段，绿色框是竖屏里能看到的部分。再点「制作横屏 MP4」，用三份原录像重新剪出十秒横屏短片。
+[**找到另一只大雁 →**](https://spikeyang1030-maker.github.io/spliceback/wide/?find=geese#zh)　用桌面版 Chrome 或 Edge 打开。拖动滑块，比较竖屏成片和横屏原片。勾选 `geese.mp4`，点「补入勾选片段」，就能把缺失的 63 帧补回去，保留其余三个镜头。
 
-[![竖屏成片和完整的横屏原片，取景框外还有一只大雁](./spliceback-wide.jpg)](https://spikeyang1030-maker.github.io/spliceback/wide/#zh)
+[![竖屏成片和完整的横屏原片，取景框外还有一只大雁](./spliceback-wide.jpg)](https://spikeyang1030-maker.github.io/spliceback/wide/?find=geese#zh)
 
-这项预览需要原素材和逐段固定的取景位置。在两条各三分钟、使用同一批实拍素材的测试片里，8,640 帧中有 7,047 帧自动找对了原文件和对应帧，另有 1,593 帧留给人确认。[实验方法与局限](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md)
+[打开完整剪辑器](https://spikeyang1030-maker.github.io/spliceback/wide/#zh) · [看两批原片如何拼回时间线](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md#recovery-in-two-batches)
+
+这项预览需要原素材，每段的取景位置要固定。一次提供全部九份原片时，两条三分钟测试片共 8,640 帧，自动找对了其中 7,047 帧的原文件和入点，另有 1,593 帧留待确认。[实验方法与局限](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md)
 
 [中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [18 秒看改剪](https://spikeyang1030-maker.github.io/spliceback/clips/#zh) · [找回被剪掉的声音](https://spikeyang1030-maker.github.io/spliceback/cut/sound/) · [按成品音频剪视频](https://spikeyang1030-maker.github.io/spliceback/audio/)
 
