@@ -35,7 +35,13 @@
 
 **[wheelpair](https://github.com/spikeyang1030-maker/wheelpair)**　新版安装包里文件更多，为什么还会漏掉一个模块？这个命令行工具逐项比较 Python 安装包的文件和命令入口，首次发布也能检查。[复现三个真实案例](https://github.com/spikeyang1030-maker/wheelpair/blob/main/README.zh-CN.md)
 
-### 提交给上游的补丁
+### 已合并 · [Pygments #3667](https://github.com/pygments/pygments/pull/3667)
+
+C 和 C++ 函数参数表里，`// ) int ignored` 是一整行注释。旧版遇到 `)` 就提前结束参数匹配，把里面的 `int` 当成了类型。这个补丁让分词器读完整条注释，并补上声明和定义的回归用例。
+
+[上游合并记录](https://github.com/pygments/pygments/commit/41a571e86246721b565c4844ce93e3855f2c571b) · [原问题 #1139](https://github.com/pygments/pygments/issues/1139)　同一组 8 个本地复现用例在合并前通过 4 个，合并后全部通过。
+
+### 其他上游投稿
 
 | 项目 | 解决的问题 |
 | --- | --- |
@@ -43,6 +49,5 @@
 | [python-markdown2 #813](https://github.com/trentm/python-markdown2/pull/813) | 只有表头的表格会跨过空行，吞掉下一张表格或带竖线的正文。 |
 | [Lean doc-gen4 #459](https://github.com/leanprover/doc-gen4/pull/459) | 文档漏掉了 `protected`，读者难以看出哪些定理仍需带命名空间使用。 |
 | [Lean doc-gen4 #460](https://github.com/leanprover/doc-gen4/pull/460) | 先后生成几个库的文档后，查询第一个库可能拿到最后一个库的页面清单。 |
-| [Pygments #3667](https://github.com/pygments/pygments/pull/3667) | C 和 C++ 函数参数中的行注释含右括号时，注释里的词可能被当成代码高亮。 |
 
 SpliceBack、两步能走到哪里、wheelpair 和这些补丁的主要实现与测试由 OpenAI Codex 在账号所有者授权下完成。评审和合并状态见各项目的 PR 页面。
