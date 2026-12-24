@@ -17,6 +17,8 @@
 
 [**在浏览器里换主角 →**](https://spikeyang1030-maker.github.io/spliceback/wide/?reframe=1#zh)　用桌面版 Chrome 或 Edge 打开，点「试试右边的雁」，拖动进度条。也可以自己点选主体，导出静音竖屏 MP4 或可编辑的 Shotcut 工程。
 
+[**900 帧里，哪一帧偏了一个像素？**](https://spikeyang1030-maker.github.io/spliceback/wide/uhd/#zh)　三段录像放大到 4K，裁成 30 秒竖屏视频。找回的原片和时间逐帧吻合，取景框有一帧偏了 1 像素。可以定位这一帧，下载全部 900 帧的测量数据。
+
 [用自己的视频](https://spikeyang1030-maker.github.io/spliceback/local/?portrait=1#zh) · [离线版](https://spikeyang1030-maker.github.io/spliceback/local/SpliceBack-Local.zip) · [跟踪移动取景](https://spikeyang1030-maker.github.io/spliceback/wide/?track=1#zh) · [原理与逐帧验证](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md#check-the-exported-pixels) · [中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md)
 
 ### 已经在原点，为什么还要绕一圈？
