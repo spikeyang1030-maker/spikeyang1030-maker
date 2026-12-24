@@ -11,15 +11,15 @@
 
 [**SpliceBack**](https://github.com/spikeyang1030-maker/spliceback) 在浏览器里找回可编辑的时间线。视频留在本机，支持离线使用。主要开发由 Codex 完成。
 
-[**试一条 10 秒的成片 →**](https://spikeyang1030-maker.github.io/spliceback/split/#zh)　左边是上海夜景的最后一帧，右边是雁群的第一帧。检查三个剪点，下载工程，就能在 Shotcut 里把雁群移到开头。只有成片时，已经剪掉的画面无法找回。
+[**把雁群移到开头 →**](https://spikeyang1030-maker.github.io/spliceback/split/?order=1#zh)　只有一条十秒成片。浏览器找到了四个镜头，已经选中第二个。点「移到开头」和「生成静音 MP4」，看雁群先出场。还可以下载工程，在 Shotcut 里接着剪。
 
 [**如果横屏原片还在 →**](https://spikeyang1030-maker.github.io/spliceback/wide/?reframe=1#zh)　从竖屏成片反查每个镜头的原片、起止帧和取景框。点「试试右边的雁」，让镜头跟着另一只雁走。[看 4.5 秒对照](https://spikeyang1030-maker.github.io/spliceback/wide/reframe-zh.mp4)
 
 [![左边是找回的取景，右边是给另一只雁重做的竖屏镜头。](https://raw.githubusercontent.com/spikeyang1030-maker/spliceback/4b3b8cfe2ad7ae694b9aee335c6399e0f36d11fc/docs/reframe-zh.png)](https://spikeyang1030-maker.github.io/spliceback/wide/?reframe=1#zh)
 
-[**900 帧里，哪一帧偏了一个像素？**](https://spikeyang1030-maker.github.io/spliceback/wide/uhd/#zh)　三段录像放大到 4K，裁成 30 秒竖屏视频。找回的原片和时间逐帧吻合，取景框有一帧偏了 1 像素。可以定位这一帧，下载全部 900 帧的测量数据。
+[**有 140 帧看起来像别处，真的剪错了吗？**](https://github.com/spikeyang1030-maker/spikeyang1030-maker/tree/main/notes/shot-order)　用近两分钟的成片做了一次实验。把 49 个镜头重新排列，在浏览器编码前核对全部 2,802 帧。附复现脚本。
 
-[用自己的视频](https://spikeyang1030-maker.github.io/spliceback/local/#zh) · [离线版](https://spikeyang1030-maker.github.io/spliceback/local/SpliceBack-Local.zip) · [原理与逐帧验证](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md#check-the-exported-pixels) · [中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [English demo](https://spikeyang1030-maker.github.io/spliceback/split/#en)
+[用自己的视频](https://spikeyang1030-maker.github.io/spliceback/local/#zh) · [离线版](https://spikeyang1030-maker.github.io/spliceback/local/SpliceBack-Local.zip) · [4K 逐帧测量](https://spikeyang1030-maker.github.io/spliceback/wide/uhd/#zh) · [取景原理](https://github.com/spikeyang1030-maker/spliceback/blob/main/docs/landscape.md#check-the-exported-pixels) · [中文说明](https://github.com/spikeyang1030-maker/spliceback/blob/main/README.zh-CN.md) · [English demo](https://spikeyang1030-maker.github.io/spliceback/split/?order=1#en)
 
 ### 已经在原点，为什么还要绕一圈？
 
